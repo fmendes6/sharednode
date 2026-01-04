@@ -1,0 +1,55 @@
+<svg width="400" height="150" viewBox="0 0 400 150" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .sn-line { fill: none; stroke: #C06015; stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; }
+      .sn-dot-active { fill: #C06015; }
+      .sn-dot-inactive { fill: #E6E6E6; }
+    </style>
+  </defs>
+
+  <path class="sn-line" d="
+    M 125,25 L 175,25
+    M 125,25 L 75,75
+    L 125,75 L 175,75
+    L 125,125
+    L 75,125
+  "/>
+
+  <path class="sn-line" d="
+    M 225,25 L 225,125
+    M 225,25 L 275,75 L 325,125
+    M 325,25 L 325,125
+  "/>
+
+  <circle cx="25" cy="25" r="14" class="sn-dot-inactive" />
+  <circle cx="25" cy="75" r="14" class="sn-dot-inactive" />
+  <circle cx="25" cy="125" r="14" class="sn-dot-inactive" />
+
+  <circle cx="75" cy="25" r="14" class="sn-dot-inactive" />
+  <circle cx="75" cy="75" r="14" class="sn-dot-active" />
+  <circle cx="75" cy="125" r="14" class="sn-dot-active" />
+
+  <circle cx="125" cy="25" r="14" class="sn-dot-active" />
+  <circle cx="125" cy="75" r="14" class="sn-dot-active" />
+  <circle cx="125" cy="125" r="14" class="sn-dot-active" />
+
+  <circle cx="175" cy="25" r="14" class="sn-dot-active" />
+  <circle cx="175" cy="75" r="14" class="sn-dot-active" />
+  <circle cx="175" cy="125" r="14" class="sn-dot-inactive" />
+
+  <circle cx="225" cy="25" r="14" class="sn-dot-active" />
+  <circle cx="225" cy="75" r="14" class="sn-dot-active" />
+  <circle cx="225" cy="125" r="14" class="sn-dot-active" />
+
+  <circle cx="275" cy="25" r="14" class="sn-dot-inactive" />
+  <circle cx="275" cy="75" r="14" class="sn-dot-active" />
+  <circle cx="275" cy="125" r="14" class="sn-dot-inactive" />
+
+  <circle cx="325" cy="25" r="14" class="sn-dot-active" />
+  <circle cx="325" cy="75" r="14" class="sn-dot-active" />
+  <circle cx="325" cy="125" r="14" class="sn-dot-active" />
+
+  <circle cx="375" cy="25" r="14" class="sn-dot-inactive" />
+  <circle cx="375" cy="75" r="14" class="sn-dot-inactive" />
+  <circle cx="375" cy="125" r="14" class="sn-dot-inactive" />
+</svg>

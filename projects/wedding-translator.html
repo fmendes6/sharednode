@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Wedding Translator - Details</title>
+        <link rel="stylesheet" href="../assets/styles/project.css" />
+    </head>
+    <body>
+        <div class="container">
+            <header>
+                <a href="/" class="back-link">← Back to Projects</a>
+                <h1>Wedding Translator</h1>
+                <p class="intro">
+                    A near real-time, multilingual translation tool designed to
+                    ensure every guest feels included.
+                </p>
+            </header>
+
+            <!-- Visuals / Gallery Section -->
+            <section class="project-visuals">
+                <!-- Placeholder for Demo GIF/Video -->
+                <div class="visual-item">
+                    <!-- Ideally a GIF or Video showing the live transcription -->
+                    <img
+                        src="../assets/images/wedding/wedding_guests.png"
+                        alt="Guests view"
+                        onerror="
+                            this.src =
+                                'https://placehold.co/600x400?text=Live+Translation+Interface'
+                        "
+                    />
+                    <div class="visual-caption">
+                        Guest View: Live speech-to-text stream
+                    </div>
+                </div>
+
+                <!-- Placeholder for QR Code/Access -->
+                <div class="visual-item">
+                    <img
+                        src="../assets/images/wedding/wedding_experience.gif"
+                        alt="Speaking and broadcasting"
+                        onerror="
+                            this.src =
+                                'https://placehold.co/600x400?text=Easy+QR+Access'
+                        "
+                    />
+                    <div class="visual-caption">
+                        Demo: Speakers and guests user experience
+                    </div>
+                </div>
+            </section>
+
+            <div class="content-grid">
+                <!-- Main Features -->
+                <section class="features-section">
+                    <h2>Key Features</h2>
+                    <ul class="feature-list">
+                        <li>
+                            <span class="feature-title"
+                                >Live transcription</span
+                            >
+                            <span class="feature-desc"
+                                >Converts speech to text with different speaking
+                                modes (push-to-talk, start and stop) and
+                                acceptable latency.</span
+                            >
+                        </li>
+                        <li>
+                            <span class="feature-title"
+                                >Contextual translation and localisation</span
+                            >
+                            <span class="feature-desc"
+                                >Seamlessly translates and localizes speech,
+                                adapting it to the specific cultural context of
+                                each country.
+                            </span>
+                        </li>
+                        <li>
+                            <span class="feature-title"
+                                >Multi-Language Support</span
+                            >
+                            <span class="feature-desc"
+                                >Supports simultaneous translation into English,
+                                Spanish and Portuguese, allowing guests to
+                                select their preferred language.</span
+                            >
+                        </li>
+                        <li>
+                            <span class="feature-title"
+                                >Zero-Install Access</span
+                            >
+                            <span class="feature-desc"
+                                >Built as a responsibe website. Guests page is
+                                embeddable in an existing website. No app store
+                                downloads needed.</span
+                            >
+                        </li>
+                        <li>
+                            <span class="feature-title"
+                                >Transcript History</span
+                            >
+                            <span class="feature-desc"
+                                >Archives the live translation stream, allowing
+                                guests to stay present and focused on the couple
+                                while ensuring they can catch up on speeches at
+                                their own pace.</span
+                            >
+                        </li>
+                        <li>
+                            <span class="feature-title"
+                                >Offline Resilience</span
+                            >
+                            <span class="feature-desc"
+                                >Optimized for venues with spotty connectivity.
+                                The Server Side Events solution handles
+                                reconnections gracefully.</span
+                            >
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- Tech Stack Sidebar -->
+                <aside class="tech-stack">
+                    <h3>Tech Stack</h3>
+
+                    <div class="tech-category">
+                        <h4>Frontend</h4>
+                        <div class="tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">HTMX</span>
+                            <span class="tag">Vanilla JS</span>
+                            <span class="tag">DaisyUI</span>
+                        </div>
+                    </div>
+
+                    <div class="tech-category">
+                        <h4>Backend</h4>
+                        <div class="tags">
+                            <span class="tag">Go</span>
+                            <span class="tag">SQLite</span>
+                        </div>
+                    </div>
+
+                    <div class="tech-category">
+                        <h4>AI & Services</h4>
+                        <div class="tags">
+                            <span class="tag">Gemini</span>
+                            <span class="tag">LibreTranslate</span>
+                        </div>
+                    </div>
+
+                    <div class="tech-category">
+                        <h4>Infrastructure</h4>
+                        <div class="tags">
+                            <span class="tag">Docker</span>
+                            <span class="tag">Nginx</span>
+                            <span class="tag">Github Actions</span>
+                            <span class="tag">Hetzner</span>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+
+            <footer>&copy; 2025 Sharednode. Built by Filipe Mendes.</footer>
+        </div>
+    </body>
+</html>
